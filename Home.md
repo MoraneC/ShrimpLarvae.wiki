@@ -4,7 +4,7 @@ Repository to store the scripts used with [OpenDrift](https://github.com/OpenDri
 
 3 kinds of scripts:
 
-- Added Functions
+- [Added Functions](https://github.com/MoraneC/ShrimpLarvae/wiki/Added-functions)
 
 - IBM
 
