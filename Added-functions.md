@@ -1,7 +1,22 @@
-Function used with OpenDrift 
+# Function used with OpenDrift 
 
-_Vertical_module_
+## _Vertical_module_
 
-_Get_2Dvar_interp_
+Have 2 functions which are activated if process of Vertical movement is implemented in the configuration of the IBM. Cannot work together.
 
-_Reader_ROMS_Native_ has been slightly modified from the original [OpenDrift script](opendrift/opendrift/readers/reader_ROMS_native.py) since the ROMS's outputs has other names for variables.
+
+**Verticalmodule:** Implement the vertical displacement of the particles without the diffusivity coefficient.
+
+Activated by `Processes:verticalmodule` is True
+To implement only buoyancy, turn `processes:Buoyancy` to True
+To implement only Settlement, turn `processes:Settlement` to True
+
+**Verticalmixing:** Implement the vertical displacement of the particles with the diffusivity coefficient
+
+Activated by `Processes:turbulentmixing` is True.
+To implement only Diffusivity, set `processes:buoyancy` and `processes:Settlement` to **False**.
+
+
+## _Get_2Dvar_interp_
+
+Is getting the Bathymetry of the point coordinates by interpolation
